@@ -56,6 +56,12 @@ Run the application:
 streamlit run app.py
 ```
 
+## 🌐 Live Demo
+
+🚀 [Click here to try MailPilot AI](https://kateqcbifomg3d2hnasnf.streamlit.app)
+
+
+
 ## ⚠️ Limitations
 
 - Emails are submitted manually through the interface.
