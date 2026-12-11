@@ -56,10 +56,6 @@ Run the application:
 streamlit run app.py
 ```
 
-## 📸 Screenshots
-
-Screenshots of the Streamlit interface and n8n workflow will be added here.
-
 ## ⚠️ Limitations
 
 - Emails are submitted manually through the interface.
